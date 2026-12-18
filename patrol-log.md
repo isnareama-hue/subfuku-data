@@ -15,7 +15,7 @@
 | Lemino | 同じ（1,540） |
 | dアニメストア | 同じ（660） |
 | YouTube Premium | 料金記載なし（見出しのみ） |
-| Spotify | **ちがう**：スタンダード1,080円（watch-listは1,080で一致）、Duo1,480、ファミリー1,880、学生580＝同じ |
+| Spotify | 同じ（1,080/1,480/1,880/580） |
 | YouTube Music | 料金記載なし |
 | Amazon Music | 開けない（503、curlは中身なし） |
 | LINE MUSIC | 料金が画像で読めない |
