@@ -1,5 +1,57 @@
 # 見回りの記録
 
+## 2026-12-18（週次・全件）
+### priceSource 30件の結果
+| サービス | 結果 |
+|---|---|
+| Netflix | 開けたが米ドル表記のページで日本円は確認不可（watch-listと矛盾なし／確認できず） |
+| Amazonプライム | 開けない（503、curlは403） |
+| Disney+ | 同じ（1,250/12,500/1,670/16,700。2026-05-01適用済みで60日より前） |
+| U-NEXT | 同じ（月額2,189。改定の記載なし） |
+| Hulu | 開けたが料金記載なし（ブラウザ案内のみ） |
+| DAZN | 開けない（403） |
+| ABEMAプレミアム | 開けない（403） |
+| DMM TV | **値上げあり**：550→660円、2027-02-01から（下に記載） |
+| Lemino | 同じ（1,540） |
+| dアニメストア | 同じ（660） |
+| YouTube Premium | 料金記載なし（見出しのみ） |
+| Spotify | **ちがう**：スタンダード1,080円（watch-listは1,080で一致）、Duo1,480、ファミリー1,880、学生580＝同じ |
+| YouTube Music | 料金記載なし |
+| Amazon Music | 開けない（503、curlは中身なし） |
+| LINE MUSIC | 料金が画像で読めない |
+| AWA | 同じ（980/9,800/480） |
+| 楽天ミュージック | 同じ |
+| Kindle Unlimited | 開けない（503、curlは中身なし） |
+| 楽天マガジン | 同じ（597/5,980） |
+| dマガジン | 開けない（403） |
+| Nintendo Switch Online | 同じ（400/3,000/5,900/5,800/9,900） |
+| PlayStation Plus | 料金記載なし |
+| Xbox Game Pass | 2026-04-22に改定済み（60日より前）。Ultimate 1,550・PC 1,300は一致 |
+| Google One | 料金記載なし |
+| Dropbox | 米ドル表記で確認不可 |
+| ChatGPT | 米ドル表記で確認不可 |
+| Canva | 開けない（403） |
+| Microsoft 365 | Family 2,740/27,400は一致（他は確認不可） |
+| Adobe Creative Cloud | Pro年間9,080、Photoshop等3,280、フォト2,380は一致 |
+| LYPプレミアム | 同じ（508/290/890/1,590/2,290。iOS/Android版はWeb版と別料金650円で、最終改定2026-11-17） |
+
+### 開けなかったページ
+Amazonプライム、DAZN、ABEMA、Amazon Music、Kindle Unlimited、dマガジン、Canva（503/403。1回開き直しとcurlも試したが不可）
+
+### 足した行
+- DMM TV「DMMプレミアム」月 550→660円、2027-02-01から。出典：https://support.dmm.com/premium/article/47489（DMM公式ヘルプ、curlでも本文を確認）
+
+### 書かなかった候補と理由
+- ソフトバンクのYouTube Premiumバリュー特典（2027-02-01）：キャリア特典の改定で直接契約の値段ではない。
+- マネーフォワード クラウド：個人事業主・法人向けで個人向けではない。
+- DMM×DAZNホーダイの料金改定：DAZN単体の値段ではなく、公式ページで確認できず。
+- Apple Music/Apple One（2026-07改定済み）：from が60日より前。
+- au経由Netflix（2027-06-01）：キャリア経由の値段。
+
+### watch-list.json の値段と公式がちがった物
+なし（確認できた範囲）。
+
+
 ## 2026-12-18（再実行）
 - 見たページ：5件（Netflix、Spotify、YouTube Premium、Disney+、U-NEXT）。Amazonプライムは503で開けず。残りの priceSource は時間の都合で未確認。
 - 足した行：0件
