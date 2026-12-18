@@ -9,7 +9,19 @@
    "oldPrice": 550,
    "newPrice": 660,
    "from": "2027-02-01",
-   "source": "https://support.dmm.com/premium/article/47489"
+   "source": "https://tv.dmm.com/notifications/?id=44898d64-885d-4fdf-bcc7-e031d070da42",
+   "note": "払い方で始まる日が変わります"
+  },
+  {
+   "id": "dmm-tv-premium-appstore-month-2027-02",
+   "service": "DMM TV",
+   "plan": "DMMプレミアム（アプリ内課金）",
+   "cycle": "month",
+   "oldPrice": 650,
+   "newPrice": 760,
+   "from": "2027-02-01",
+   "source": "https://tv.dmm.com/notifications/?id=44898d64-885d-4fdf-bcc7-e031d070da42",
+   "note": "アプリ内課金の人は2月以降の更新日から順に変わります"
   }
  ]
 }
