@@ -1,8 +1,34 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
+ "note": "service はアプリのカタログと同じ名前。plans と priceSource があるものは公式の料金ページを毎週直接見る。",
  "services": [
   {
+   "service": "Netflix",
+   "catalogPrice": 1790,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "広告つきスタンダード",
+     "price": 990,
+     "cycle": "month"
+    },
+    {
+     "label": "スタンダード",
+     "price": 1790,
+     "cycle": "month"
+    },
+    {
+     "label": "プレミアム",
+     "price": 2590,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://help.netflix.com/ja/node/24926"
+  },
+  {
    "service": "Amazonプライム",
+   "catalogPrice": 600,
+   "cycle": "month",
    "plans": [
     {
      "label": "月額プラン",
@@ -28,39 +54,9 @@
    "priceSource": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
   },
   {
-   "service": "Netflix",
-   "plans": [
-    {
-     "label": "広告つきスタンダード",
-     "price": 990,
-     "cycle": "month"
-    },
-    {
-     "label": "スタンダード",
-     "price": 1790,
-     "cycle": "month"
-    },
-    {
-     "label": "プレミアム",
-     "price": 2590,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://help.netflix.com/ja/node/24926"
-  },
-  {
-   "service": "U-NEXT",
-   "plans": [
-    {
-     "label": "月額プラン",
-     "price": 2189,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://help.unext.jp/guide/detail/types-of-service-plan"
-  },
-  {
    "service": "Disney+",
+   "catalogPrice": 1250,
+   "cycle": "month",
    "plans": [
     {
      "label": "スタンダード",
@@ -86,7 +82,140 @@
    "priceSource": "https://help.disneyplus.com/ja/article/disneyplus-price"
   },
   {
+   "service": "U-NEXT",
+   "catalogPrice": 2189,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "月額プラン",
+     "price": 2189,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://help.unext.jp/guide/detail/types-of-service-plan"
+  },
+  {
+   "service": "Hulu",
+   "catalogPrice": 1320,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "月額プラン",
+     "price": 1320,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://www.hulu.jp/"
+  },
+  {
+   "service": "DAZN",
+   "catalogPrice": 4200,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "スタンダード",
+     "price": 4200,
+     "cycle": "month"
+    },
+    {
+     "label": "スタンダード年間一括",
+     "price": 32000,
+     "cycle": "year"
+    },
+    {
+     "label": "スタンダード年間月払い",
+     "price": 3200,
+     "cycle": "month"
+    },
+    {
+     "label": "グローバル",
+     "price": 980,
+     "cycle": "month"
+    },
+    {
+     "label": "ベースボール",
+     "price": 2300,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://www.dazn.com/ja-JP/news/%E3%81%9D%E3%81%AE%E4%BB%96/dazn%E3%83%80%E3%82%BE%E3%83%BC%E3%83%B3%E3%81%AE%E6%9C%88%E9%A1%8D%E6%96%99%E9%87%91%E6%94%AF%E6%89%95%E9%80%80%E4%BC%9A%E8%A7%A3%E7%B4%84%E6%96%B9%E6%B3%95%E3%81%AF-%E3%81%8A%E5%BE%97%E5%89%B2%E5%BC%95%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AA%E3%81%A9/191v1qw6f2r2s1moecxikituue"
+  },
+  {
+   "service": "ABEMAプレミアム",
+   "catalogPrice": 1180,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "広告つきプレミアム",
+     "price": 680,
+     "cycle": "month"
+    },
+    {
+     "label": "プレミアム",
+     "price": 1180,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://help.abema.tv/hc/ja/articles/55297041707545"
+  },
+  {
+   "service": "DMM TV",
+   "catalogPrice": 550,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "DMMプレミアム",
+     "price": 550,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://support.dmm.com/premium/article/47489"
+  },
+  {
+   "service": "Lemino",
+   "catalogPrice": 1540,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "プレミアム",
+     "price": 1540,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://www.docomo.ne.jp/service/lemino/"
+  },
+  {
+   "service": "FOD",
+   "catalogPrice": 1320,
+   "cycle": "month"
+  },
+  {
+   "service": "TELASA",
+   "catalogPrice": 990,
+   "cycle": "month"
+  },
+  {
+   "service": "dアニメストア",
+   "catalogPrice": 660,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "月額",
+     "price": 660,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://www.docomo.ne.jp/service/dmarket/anime_store/"
+  },
+  {
+   "service": "Apple TV",
+   "catalogPrice": 1200,
+   "cycle": "month"
+  },
+  {
    "service": "YouTube Premium",
+   "catalogPrice": 1280,
+   "cycle": "month",
    "plans": [
     {
      "label": "個人",
@@ -122,98 +251,70 @@
    "priceSource": "https://www.youtube.com/premium"
   },
   {
-   "service": "Hulu",
-   "plans": [
-    {
-     "label": "月額プラン",
-     "price": 1320,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://www.hulu.jp/"
+   "service": "Apple Music",
+   "catalogPrice": 1180,
+   "cycle": "month"
   },
   {
-   "service": "dアニメストア",
-   "plans": [
-    {
-     "label": "月額",
-     "price": 660,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://www.docomo.ne.jp/service/dmarket/anime_store/"
-  },
-  {
-   "service": "ABEMAプレミアム",
-   "plans": [
-    {
-     "label": "広告つきプレミアム",
-     "price": 680,
-     "cycle": "month"
-    },
-    {
-     "label": "プレミアム",
-     "price": 1180,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://help.abema.tv/hc/ja/articles/55297041707545"
-  },
-  {
-   "service": "DAZN",
+   "service": "Spotify",
+   "catalogPrice": 1080,
+   "cycle": "month",
    "plans": [
     {
      "label": "スタンダード",
-     "price": 4200,
+     "price": 1080,
      "cycle": "month"
     },
     {
-     "label": "スタンダード年間一括",
-     "price": 32000,
+     "label": "Duo",
+     "price": 1480,
+     "cycle": "month"
+    },
+    {
+     "label": "ファミリー",
+     "price": 1880,
+     "cycle": "month"
+    },
+    {
+     "label": "学生",
+     "price": 580,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://www.spotify.com/jp/premium/"
+  },
+  {
+   "service": "YouTube Music",
+   "catalogPrice": 1080,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "個人",
+     "price": 1080,
+     "cycle": "month"
+    },
+    {
+     "label": "個人（1年）",
+     "price": 10800,
      "cycle": "year"
     },
     {
-     "label": "スタンダード年間月払い",
-     "price": 3200,
+     "label": "ファミリー",
+     "price": 1680,
      "cycle": "month"
     },
     {
-     "label": "グローバル",
-     "price": 980,
-     "cycle": "month"
-    },
-    {
-     "label": "ベースボール",
-     "price": 2300,
+     "label": "学生",
+     "price": 580,
      "cycle": "month"
     }
    ],
-   "priceSource": "https://www.dazn.com/ja-JP/news/%E3%81%9D%E3%81%AE%E4%BB%96/dazn%E3%83%80%E3%82%BE%E3%83%BC%E3%83%B3%E3%81%AE%E6%9C%88%E9%A1%8D%E6%96%99%E9%87%91%E6%94%AF%E6%89%95%E9%80%80%E4%BC%9A%E8%A7%A3%E7%B4%84%E6%96%B9%E6%B3%95%E3%81%AF-%E3%81%8A%E5%BE%97%E5%89%B2%E5%BC%95%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AA%E3%81%A9/191v1qw6f2r2s1moecxikituue"
-  },
-  {
-   "service": "DMM TV",
-   "plans": [
-    {
-     "label": "DMMプレミアム",
-     "price": 550,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://support.dmm.com/premium/article/47489"
-  },
-  {
-   "service": "Lemino",
-   "plans": [
-    {
-     "label": "プレミアム",
-     "price": 1540,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://www.docomo.ne.jp/service/lemino/"
+   "priceSource": "https://www.youtube.com/musicpremium"
   },
   {
    "service": "Amazon Music",
+   "catalogPrice": 1180,
+   "cycle": "month",
    "plans": [
     {
      "label": "個人（プライム）",
@@ -254,59 +355,9 @@
    "priceSource": "https://www.amazon.co.jp/b?ie=UTF8&node=7993628051"
   },
   {
-   "service": "Spotify",
-   "plans": [
-    {
-     "label": "スタンダード",
-     "price": 1080,
-     "cycle": "month"
-    },
-    {
-     "label": "Duo",
-     "price": 1480,
-     "cycle": "month"
-    },
-    {
-     "label": "ファミリー",
-     "price": 1880,
-     "cycle": "month"
-    },
-    {
-     "label": "学生",
-     "price": 580,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://www.spotify.com/jp/premium/"
-  },
-  {
-   "service": "YouTube Music",
-   "plans": [
-    {
-     "label": "個人",
-     "price": 1080,
-     "cycle": "month"
-    },
-    {
-     "label": "個人（1年）",
-     "price": 10800,
-     "cycle": "year"
-    },
-    {
-     "label": "ファミリー",
-     "price": 1680,
-     "cycle": "month"
-    },
-    {
-     "label": "学生",
-     "price": 580,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://www.youtube.com/musicpremium"
-  },
-  {
    "service": "LINE MUSIC",
+   "catalogPrice": 1080,
+   "cycle": "month",
    "plans": [
     {
      "label": "一般",
@@ -338,6 +389,8 @@
   },
   {
    "service": "AWA",
+   "catalogPrice": 980,
+   "cycle": "month",
    "plans": [
     {
      "label": "スタンダード",
@@ -359,6 +412,8 @@
   },
   {
    "service": "楽天ミュージック",
+   "catalogPrice": 980,
+   "cycle": "month",
    "plans": [
     {
      "label": "スタンダード",
@@ -395,6 +450,8 @@
   },
   {
    "service": "Kindle Unlimited",
+   "catalogPrice": 980,
+   "cycle": "month",
    "plans": [
     {
      "label": "読み放題",
@@ -405,7 +462,14 @@
    "priceSource": "https://www.amazon.co.jp/b?ie=UTF8&node=4488502051"
   },
   {
+   "service": "Audible",
+   "catalogPrice": 880,
+   "cycle": "month"
+  },
+  {
    "service": "楽天マガジン",
+   "catalogPrice": 597,
+   "cycle": "month",
    "plans": [
     {
      "label": "月額",
@@ -422,6 +486,8 @@
   },
   {
    "service": "dマガジン",
+   "catalogPrice": 580,
+   "cycle": "month",
    "plans": [
     {
      "label": "月額",
@@ -432,7 +498,24 @@
    "priceSource": "https://dmagazine.docomo.ne.jp/help/faq/"
   },
   {
+   "service": "ピッコマ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "少年ジャンプ+",
+   "catalogPrice": 980,
+   "cycle": "month"
+  },
+  {
+   "service": "LINEマンガ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
    "service": "Nintendo Switch Online",
+   "catalogPrice": 400,
+   "cycle": "month",
    "plans": [
     {
      "label": "個人",
@@ -464,6 +547,8 @@
   },
   {
    "service": "PlayStation Plus",
+   "catalogPrice": 850,
+   "cycle": "month",
    "plans": [
     {
      "label": "エッセンシャル",
@@ -500,6 +585,8 @@
   },
   {
    "service": "Xbox Game Pass",
+   "catalogPrice": 1550,
+   "cycle": "month",
    "plans": [
     {
      "label": "Essential",
@@ -525,7 +612,39 @@
    "priceSource": "https://news.xbox.com/ja-jp/2026/04/22/xbox-game-pass-update/"
   },
   {
+   "service": "Apple Arcade",
+   "catalogPrice": 900,
+   "cycle": "month"
+  },
+  {
+   "service": "日経電子版",
+   "catalogPrice": 4277,
+   "cycle": "month"
+  },
+  {
+   "service": "NewsPicks",
+   "catalogPrice": 1850,
+   "cycle": "month"
+  },
+  {
+   "service": "クックパッド",
+   "catalogPrice": 308,
+   "cycle": "month"
+  },
+  {
+   "service": "Uber One",
+   "catalogPrice": 698,
+   "cycle": "month"
+  },
+  {
+   "service": "出前館",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
    "service": "Google One",
+   "catalogPrice": 290,
+   "cycle": "month",
    "plans": [
     {
      "label": "100GB",
@@ -562,6 +681,8 @@
   },
   {
    "service": "Dropbox",
+   "catalogPrice": 1200,
+   "cycle": "month",
    "plans": [
     {
      "label": "Plus",
@@ -587,7 +708,300 @@
    "priceSource": "https://www.dropbox.com/ja/plans?billing=monthly"
   },
   {
+   "service": "iCloud+",
+   "catalogPrice": 180,
+   "cycle": "month"
+  },
+  {
+   "service": "ChatGPT",
+   "catalogPrice": 3000,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "Go",
+     "price": 1400,
+     "cycle": "month"
+    },
+    {
+     "label": "Plus",
+     "price": 3000,
+     "cycle": "month"
+    },
+    {
+     "label": "Pro",
+     "price": 16800,
+     "cycle": "month"
+    }
+   ],
+   "priceSource": "https://chatgpt.com/ja-JP/pricing/"
+  },
+  {
+   "service": "LINE",
+   "catalogPrice": 508,
+   "cycle": "month"
+  },
+  {
+   "service": "Duolingo",
+   "catalogPrice": 1990,
+   "cycle": "month"
+  },
+  {
+   "service": "Canva",
+   "catalogPrice": 1180,
+   "cycle": "month",
+   "plans": [
+    {
+     "label": "プロ",
+     "price": 1180,
+     "cycle": "month"
+    },
+    {
+     "label": "プロ",
+     "price": 11800,
+     "cycle": "year"
+    },
+    {
+     "label": "ビジネス",
+     "price": 1880,
+     "cycle": "month"
+    },
+    {
+     "label": "ビジネス",
+     "price": 18800,
+     "cycle": "year"
+    }
+   ],
+   "priceSource": "https://www.canva.com/ja_jp/pricing/"
+  },
+  {
+   "service": "Notion",
+   "catalogPrice": 2000,
+   "cycle": "month"
+  },
+  {
+   "service": "Evernote",
+   "catalogPrice": 1100,
+   "cycle": "month"
+  },
+  {
+   "service": "WOWOWオンデマンド",
+   "catalogPrice": 2530,
+   "cycle": "month"
+  },
+  {
+   "service": "ニコニコ動画",
+   "catalogPrice": 990,
+   "cycle": "month"
+  },
+  {
+   "service": "NHKオンデマンド",
+   "catalogPrice": 990,
+   "cycle": "month"
+  },
+  {
+   "service": "スカパー！",
+   "catalogPrice": 3960,
+   "cycle": "month"
+  },
+  {
+   "service": "ひかりTV",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "radiko",
+   "catalogPrice": 385,
+   "cycle": "month"
+  },
+  {
+   "service": "コミックシーモア",
+   "catalogPrice": 780,
+   "cycle": "month"
+  },
+  {
+   "service": "めちゃコミック",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ブックライブ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "朝日新聞デジタル",
+   "catalogPrice": 980,
+   "cycle": "month"
+  },
+  {
+   "service": "読売新聞オンライン",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "毎日新聞",
+   "catalogPrice": 1078,
+   "cycle": "month"
+  },
+  {
+   "service": "週刊東洋経済",
+   "catalogPrice": 1980,
+   "cycle": "month"
+  },
+  {
+   "service": "スタディサプリ",
+   "catalogPrice": 2178,
+   "cycle": "month"
+  },
+  {
+   "service": "DMM英会話",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "レアジョブ英会話",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "進研ゼミ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "こどもちゃれんじ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Claude",
+   "catalogPrice": 3000,
+   "cycle": "month"
+  },
+  {
+   "service": "Google Gemini",
+   "catalogPrice": 2900,
+   "cycle": "month"
+  },
+  {
+   "service": "Perplexity",
+   "catalogPrice": 3000,
+   "cycle": "month"
+  },
+  {
+   "service": "Grammarly",
+   "catalogPrice": 4500,
+   "cycle": "month"
+  },
+  {
+   "service": "Todoist",
+   "catalogPrice": 1085,
+   "cycle": "month"
+  },
+  {
+   "service": "Zoom",
+   "catalogPrice": 2549,
+   "cycle": "month"
+  },
+  {
+   "service": "Amazon Photos",
+   "catalogPrice": 250,
+   "cycle": "month"
+  },
+  {
+   "service": "1Password",
+   "catalogPrice": 770,
+   "cycle": "month"
+  },
+  {
+   "service": "LastPass",
+   "catalogPrice": 465,
+   "cycle": "month"
+  },
+  {
+   "service": "Bitwarden",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ノートン360",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ウイルスバスター",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "NordVPN",
+   "catalogPrice": 2508,
+   "cycle": "month"
+  },
+  {
+   "service": "Apple Fitness+",
+   "catalogPrice": 980,
+   "cycle": "month"
+  },
+  {
+   "service": "Strava",
+   "catalogPrice": 1090,
+   "cycle": "month"
+  },
+  {
+   "service": "Calm",
+   "catalogPrice": 2550,
+   "cycle": "month"
+  },
+  {
+   "service": "Headspace",
+   "catalogPrice": 2010,
+   "cycle": "month"
+  },
+  {
+   "service": "Fitbit",
+   "catalogPrice": 1580,
+   "cycle": "month"
+  },
+  {
+   "service": "Flo",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Oisix",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Pairs",
+   "catalogPrice": 4100,
+   "cycle": "month"
+  },
+  {
+   "service": "with",
+   "catalogPrice": 4260,
+   "cycle": "month"
+  },
+  {
+   "service": "Tinder",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Omiai",
+   "catalogPrice": 4400,
+   "cycle": "month"
+  },
+  {
+   "service": "タップル",
+   "catalogPrice": 4400,
+   "cycle": "month"
+  },
+  {
    "service": "Microsoft 365",
+   "catalogPrice": 2130,
+   "cycle": "month",
    "plans": [
     {
      "label": "Basic",
@@ -633,54 +1047,9 @@
    "priceSource": "https://www.microsoft.com/ja-jp/microsoft-365/buy/compare-all-microsoft-365-products"
   },
   {
-   "service": "ChatGPT",
-   "plans": [
-    {
-     "label": "Go",
-     "price": 1400,
-     "cycle": "month"
-    },
-    {
-     "label": "Plus",
-     "price": 3000,
-     "cycle": "month"
-    },
-    {
-     "label": "Pro",
-     "price": 16800,
-     "cycle": "month"
-    }
-   ],
-   "priceSource": "https://chatgpt.com/ja-JP/pricing/"
-  },
-  {
-   "service": "Canva",
-   "plans": [
-    {
-     "label": "プロ",
-     "price": 1180,
-     "cycle": "month"
-    },
-    {
-     "label": "プロ",
-     "price": 11800,
-     "cycle": "year"
-    },
-    {
-     "label": "ビジネス",
-     "price": 1880,
-     "cycle": "month"
-    },
-    {
-     "label": "ビジネス",
-     "price": 18800,
-     "cycle": "year"
-    }
-   ],
-   "priceSource": "https://www.canva.com/ja_jp/pricing/"
-  },
-  {
    "service": "Adobe Creative Cloud",
+   "catalogPrice": 9080,
+   "cycle": "month",
    "plans": [
     {
      "label": "Pro",
@@ -751,7 +1120,419 @@
    "priceSource": "https://www.adobe.com/jp/creativecloud/plans.html"
   },
   {
+   "service": "Crunchyroll",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Apple One",
+   "catalogPrice": 1350,
+   "cycle": "month"
+  },
+  {
+   "service": "Google Play Pass",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "EA Play",
+   "catalogPrice": 900,
+   "cycle": "month"
+  },
+  {
+   "service": "Z会",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "スマイルゼミ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "マネーフォワード ME",
+   "catalogPrice": 540,
+   "cycle": "month"
+  },
+  {
+   "service": "freee",
+   "catalogPrice": 1958,
+   "cycle": "month"
+  },
+  {
+   "service": "ExpressVPN",
+   "catalogPrice": 2480,
+   "cycle": "month"
+  },
+  {
+   "service": "FANZA",
+   "catalogPrice": 550,
+   "cycle": "month"
+  },
+  {
+   "service": "あすけん",
+   "catalogPrice": 580,
+   "cycle": "month"
+  },
+  {
+   "service": "J SPORTS",
+   "catalogPrice": 2980,
+   "cycle": "month"
+  },
+  {
+   "service": "Rakuten TV",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "バンダイチャンネル",
+   "catalogPrice": 1100,
+   "cycle": "month"
+  },
+  {
+   "service": "music.jp",
+   "catalogPrice": 550,
+   "cycle": "month"
+  },
+  {
+   "service": "SPOTV NOW",
+   "catalogPrice": 2000,
+   "cycle": "month"
+  },
+  {
+   "service": "Amazon Kids+",
+   "catalogPrice": 780,
+   "cycle": "month"
+  },
+  {
+   "service": "パ・リーグTV",
+   "catalogPrice": 1595,
+   "cycle": "month"
+  },
+  {
+   "service": "NBA docomo",
+   "catalogPrice": 2728,
+   "cycle": "month"
+  },
+  {
+   "service": "TSUTAYA DISCAS",
+   "catalogPrice": 2200,
+   "cycle": "month"
+  },
+  {
+   "service": "KKBOX",
+   "catalogPrice": 1080,
+   "cycle": "month"
+  },
+  {
+   "service": "まんが王国",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ブック放題",
+   "catalogPrice": 550,
+   "cycle": "month"
+  },
+  {
+   "service": "audiobook.jp",
+   "catalogPrice": 1330,
+   "cycle": "month"
+  },
+  {
+   "service": "auブックパス",
+   "catalogPrice": 618,
+   "cycle": "month"
+  },
+  {
+   "service": "BOOK☆WALKER",
+   "catalogPrice": 1100,
+   "cycle": "month"
+  },
+  {
+   "service": "flier",
+   "catalogPrice": 2200,
+   "cycle": "month"
+  },
+  {
+   "service": "Adobe Lightroom",
+   "catalogPrice": 1480,
+   "cycle": "month"
+  },
+  {
+   "service": "CapCut Pro",
+   "catalogPrice": 2700,
+   "cycle": "month"
+  },
+  {
+   "service": "Picsart",
+   "catalogPrice": 2429,
+   "cycle": "month"
+  },
+  {
+   "service": "VSCO",
+   "catalogPrice": 8999,
+   "cycle": "year"
+  },
+  {
+   "service": "Box",
+   "catalogPrice": 1390,
+   "cycle": "month"
+  },
+  {
+   "service": "MEGA",
+   "catalogPrice": 1902,
+   "cycle": "month"
+  },
+  {
+   "service": "Microsoft OneDrive",
+   "catalogPrice": 260,
+   "cycle": "month"
+  },
+  {
+   "service": "Microsoft 365 Premium",
+   "catalogPrice": 3200,
+   "cycle": "month"
+  },
+  {
+   "service": "Midjourney",
+   "catalogPrice": 1500,
+   "cycle": "month"
+  },
+  {
+   "service": "Slack",
+   "catalogPrice": 1050,
+   "cycle": "month"
+  },
+  {
+   "service": "Goodnotes",
+   "catalogPrice": 1799,
+   "cycle": "year"
+  },
+  {
+   "service": "Notability",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "TimeTree",
+   "catalogPrice": 300,
+   "cycle": "month"
+  },
+  {
+   "service": "Google Workspace",
+   "catalogPrice": 880,
+   "cycle": "month"
+  },
+  {
+   "service": "Adobe Acrobat",
+   "catalogPrice": 2530,
+   "cycle": "month"
+  },
+  {
+   "service": "Zaim",
+   "catalogPrice": 440,
+   "cycle": "month"
+  },
+  {
+   "service": "Schoo",
+   "catalogPrice": 980,
+   "cycle": "month"
+  },
+  {
+   "service": "Progate",
+   "catalogPrice": 1490,
+   "cycle": "month"
+  },
+  {
+   "service": "スタディサプリENGLISH",
+   "catalogPrice": 2178,
+   "cycle": "month"
+  },
+  {
+   "service": "Speak",
+   "catalogPrice": 3800,
+   "cycle": "month"
+  },
+  {
+   "service": "ELSA Speak",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ネイティブキャンプ",
+   "catalogPrice": 7480,
+   "cycle": "month"
+  },
+  {
+   "service": "ESET",
+   "catalogPrice": 475,
+   "cycle": "month"
+  },
+  {
+   "service": "マカフィー",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "Surfshark",
+   "catalogPrice": 3188,
+   "cycle": "month"
+  },
+  {
+   "service": "みてねみまもりGPS",
+   "catalogPrice": 528,
+   "cycle": "month"
+  },
+  {
+   "service": "X Premium",
+   "catalogPrice": 980,
+   "cycle": "month"
+  },
+  {
+   "service": "Discord Nitro",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "pixivプレミアム",
+   "catalogPrice": 590,
+   "cycle": "month"
+  },
+  {
+   "service": "Pontaパス",
+   "catalogPrice": 548,
+   "cycle": "month"
+  },
+  {
+   "service": "Prime Student",
+   "catalogPrice": 300,
+   "cycle": "month"
+  },
+  {
+   "service": "airCloset",
+   "catalogPrice": 7980,
+   "cycle": "month"
+  },
+  {
+   "service": "NAVITIME",
+   "catalogPrice": 500,
+   "cycle": "month"
+  },
+  {
+   "service": "chocoZAP",
+   "catalogPrice": 3278,
+   "cycle": "month"
+  },
+  {
+   "service": "LEAN BODY",
+   "catalogPrice": 2178,
+   "cycle": "month"
+  },
+  {
+   "service": "SOELU",
+   "catalogPrice": 4378,
+   "cycle": "month"
+  },
+  {
+   "service": "Oura",
+   "catalogPrice": 999,
+   "cycle": "month"
+  },
+  {
+   "service": "WHOOP",
+   "catalogPrice": 29999,
+   "cycle": "year"
+  },
+  {
+   "service": "Zwift",
+   "catalogPrice": 2400,
+   "cycle": "month"
+  },
+  {
+   "service": "ルナルナ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "クラシル",
+   "catalogPrice": 480,
+   "cycle": "month"
+  },
+  {
+   "service": "DELISH KITCHEN",
+   "catalogPrice": 480,
+   "cycle": "month"
+  },
+  {
+   "service": "nosh",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "ヨシケイ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "食べログプレミアム",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "文春電子版",
+   "catalogPrice": 2200,
+   "cycle": "month"
+  },
+  {
+   "service": "ダイヤモンド・オンライン",
+   "catalogPrice": 1980,
+   "cycle": "month"
+  },
+  {
+   "service": "産経電子版",
+   "catalogPrice": 2750,
+   "cycle": "month"
+  },
+  {
+   "service": "日経ビジネス電子版",
+   "catalogPrice": 2500,
+   "cycle": "month"
+  },
+  {
+   "service": "テレ東BIZ",
+   "catalogPrice": 1210,
+   "cycle": "month"
+  },
+  {
+   "service": "スポーツジム・フィットネスクラブ",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "新聞の定期購読",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "NHK受信料",
+   "catalogPrice": 1100,
+   "cycle": "month"
+  },
+  {
+   "service": "定期宅配（食材・水・お菓子など）",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
+   "service": "自分で入力する（その他）",
+   "catalogPrice": 0,
+   "cycle": "month"
+  },
+  {
    "service": "LYPプレミアム",
+   "catalogPrice": 0,
+   "cycle": "month",
    "plans": [
     {
      "label": "スタンダード",
